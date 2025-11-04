@@ -1,0 +1,394 @@
+@media screen and (min-width: 1440px) {
+  .container {
+    width: 85%;
+    max-width: 1400px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .hero .content h1 {
+    font-size: 60px;
+  }
+
+  #articles .main-article {
+    width: 65%;
+  }
+
+  #articles .trending-now {
+    width: 32%;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .container {
+    width: 95%;
+  }
+
+  .content {
+    width: 100%;
+  }
+  .image {
+    width: 100%;
+  }
+
+  .navbar {
+    width: 95%;
+    padding: 12px;
+  }
+
+  .navbar .menu {
+    display: block;
+  }
+
+  .navbar .links {
+    display: none;
+  }
+
+  .navbar button {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 120px;
+    flex-direction: column;
+  }
+
+  .hero .content {
+    width: 100%;
+    margin-bottom: 50px;
+  }
+  .hero .content p {
+    width: 100%;
+  }
+
+  .hero .image {
+    padding-left: 0;
+    margin: 0 auto;
+  }
+
+  .hero .content h1 {
+    font-size: 30px;
+  }
+
+  .hero .content p {
+    font-size: 20px;
+  }
+
+  #articles .container {
+    flex-direction: column;
+  }
+
+  #articles .main-article {
+    width: 100%;
+  }
+
+  #articles .trending-now {
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+  }
+
+  .pos {
+    position: static;
+    display: flex;
+    gap: 20px;
+  }
+
+  .pos .trending,
+  .pos .categories {
+    width: 48%;
+  }
+
+  .main-article .box .inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-article .box .inner .image {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .main-article .box .inner .title {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .main-article .box .inner .title .icons {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .main-article .box .inner .title .icons span {
+    margin: 5px;
+  }
+
+  #meet::before {
+    display: none;
+  }
+  #meet .cards {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #meet .inner {
+    width: 48%;
+    margin-bottom: 20px;
+  }
+
+  .join-section {
+    flex-direction: column;
+  }
+
+  .join-section .bigger {
+    width: 100%;
+    margin-bottom: 50px;
+  }
+
+  .join-section .rebels {
+    width: 100%;
+  }
+
+  .footer-section {
+    gap: 30px;
+  }
+
+  .footer-section .info,
+  .footer-section .categories,
+  .footer-section .newsletter {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body {
+    border: none;
+  }
+
+  .navbar {
+    gap: 15px;
+    position: relative;
+    top: 0;
+  }
+
+  .navbar .links ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .navbar .links ul li {
+    margin: 5px;
+  }
+
+  .navbar .links ul a {
+    font-size: 11px;
+    padding: 8px;
+  }
+
+  .navbar .links ul i {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 80px;
+  }
+
+  .hero .content h1 {
+    font-size: 40px;
+    text-shadow: 3px 1px 0px black;
+  }
+
+  .hero .content p {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  .hero .content .btn {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero .content .btn button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .hero .content .btn .start::before,
+  .hero .content .btn .watch::before {
+    display: none;
+  }
+
+  .hero .image {
+    width: 100%;
+    transform: rotate(0deg);
+  }
+
+  .hero .image .featured {
+    left: 50%;
+    transform: translateX(-50%) rotate(10deg);
+  }
+
+  .header::before,
+  .header::after {
+    display: none;
+  }
+
+  #articles .title {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #articles .title h2 {
+    font-size: 35px;
+  }
+
+  #articles .title .fresh {
+    margin-top: 20px;
+  }
+
+  .head-section h2 {
+    font-size: 35px;
+  }
+
+  .head-section p {
+    font-size: 18px;
+  }
+
+  .pos {
+    flex-direction: column;
+  }
+
+  .pos .trending,
+  .pos .categories {
+    width: 100%;
+  }
+
+  #meet .cards {
+    flex-direction: column;
+  }
+
+  #meet .inner {
+    width: 100%;
+  }
+
+  .join-section .bigger .head {
+    font-size: 28px;
+  }
+
+  .join-section .bigger .p-join {
+    font-size: 18px;
+  }
+
+  .head-section p::after {
+    top: 50px;
+  }
+
+  .join-section .bigger button {
+    font-size: 20px;
+    padding: 20px 30px;
+    width: 100%;
+  }
+
+  .footer .logo {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer .info,
+  .footer .categories,
+  .footer .newsletter {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .footer .copy {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer .copy ul {
+    justify-content: center;
+  }
+
+  .footer .copy ul li {
+    margin: 0 10px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    width: 98%;
+    padding: 0 10px;
+  }
+
+  .hero .content h1 {
+    font-size: 32px;
+  }
+
+  .hero .content p {
+    font-size: 16px;
+  }
+
+  #articles .title h2,
+  .head-section h2 {
+    font-size: 28px;
+  }
+
+  .navbar .logo {
+    font-size: 24px;
+  }
+
+  .navbar button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .main-article .box .inner {
+    padding: 20px;
+  }
+
+  .main-article .box .inner .title .icons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-article .box .inner .title .icons span {
+    margin: 5px 0;
+  }
+
+  .hero .content .btn button,
+  #articles .main-article .load button,
+  .join-section .bigger button {
+    padding: 15px 20px;
+    font-size: 16px;
+  }
+
+  .footer .info .logo span {
+    font-size: 28px;
+  }
+
+  .footer .newsletter input {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .footer .newsletter button {
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .fs35 {
+    font-size: 28px;
+  }
+
+  .fs25 {
+    font-size: 20px;
+  }
+
+  .fs18 {
+    font-size: 16px;
+  }
+}
